@@ -1,0 +1,3 @@
+/afolder@localhost:5091 /bfolder@localhost:5093
+/fsrc@localhost:5093 /ftrgt@localhost:5095
+/nfs1@localhost:5095 /nfs2@localhost:5091

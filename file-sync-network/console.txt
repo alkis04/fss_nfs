@@ -1,0 +1,5 @@
+[2025-06-08 21:52:33] Command shutdown
+[2025-06-08 21:52:33] Shutting down manager...
+[2025-06-08 21:52:33] Waiting for all active workers to finish.
+[2025-06-08 21:52:33] Processing remaining queued tasks.
+[2025-06-08 21:52:33] Manager shutdown complete.
